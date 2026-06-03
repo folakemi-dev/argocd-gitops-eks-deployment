@@ -1,0 +1,14 @@
+Service
+Gives the pods a stable network endpoint.
+
+type: LoadBalancer
+Creates an AWS Load Balancer so the app can be accessed in the browser.
+
+selector
+Finds pods with label app: gitops-demo-app.
+
+port
+The port users access.
+
+targetPort
+The port inside the container.
