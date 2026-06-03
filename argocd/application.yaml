@@ -7,7 +7,7 @@ spec:
   project: default
 
   source:
-    repoURL: https://github.com/YOUR_GITHUB_USERNAME/argocd-gitops-eks-deployment.git
+    repoURL: https://github.com/folakemi-dev/argocd-gitops-eks-deployment.git
     targetRevision: main
     path: k8s
 
