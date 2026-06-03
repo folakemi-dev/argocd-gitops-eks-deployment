@@ -15,6 +15,6 @@ spec:
     spec:
       containers:
         - name: gitops-demo-app
-          image: folakemi01/gitops-demo-app:v1
+          image: folakemi01/gitops-demo-app:v2
           ports:
             - containerPort: 80
